@@ -30,8 +30,8 @@ int choice;
             printf("Multiplication=%.2f\n", result);
             break;
 
-        case 4;
-         if(num!=0)
+        case 4:
+         if(num2 !=0)
             printf("Division=%.2f\n", num1/num2);
             else
              printf("Cannot divide by zero.\n");
