@@ -1,6 +1,47 @@
 #include<stdio.h>
 int main()
 {
-    printf("HELLO WORLD");
+float num1, num2, result;
+int choice;
+    printf("Enter first number:");
+    scanf("%f", &num1);
+    printf("Enter second number:");
+    scanf("%f", &num2);
+    printf("\nChoose an operation:\n");
+    printf("1. Addition\n");
+    printf("2. Subtraction\n");
+    printf("3. Multiplication\n");
+    printf("4. Division\n");
+    printf("Enter your choice:");
+    scanf("%d", &choice);
+    switch(choice){
+        case 1:
+            result= num1 + num2;
+            printf("Addition=%.2f\n", result);
+            break;
+        
+            case 2:
+            result= num1 - num2;
+            printf("Subtraction=%.2f\n", result);
+            break;
+
+                case 3:
+            result= num1 * num2;
+            printf("Multiplication=%.2f\n", result);
+            break;
+
+        case 4;
+         if(num!=0)
+            printf("Division=%.2f\n", num1/num2);
+            else
+             printf("Cannot divide by zero.\n");
+        break;
+        default:
+            printf("Invalid choice.\n");
+    }
     return 0;
 }
+             
+            
+    
+    
